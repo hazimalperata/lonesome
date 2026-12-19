@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+.superpowers/
+.remember/
+.claude/settings.local.json
+KALAN.md
+docs/local/
+*.log

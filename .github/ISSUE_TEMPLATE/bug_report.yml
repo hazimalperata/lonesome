@@ -1,0 +1,46 @@
+name: Bug report
+description: Something does not work the way it should
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      description: A screenshot or a short recording helps a lot.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can I make it happen?
+      placeholder: |
+        1. Open the large form
+        2. Click ...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Lonesome version
+      description: Right-click Lonesome.exe → Properties → Details, or the commit if you run from source.
+      placeholder: 0.1.0
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version and display scaling
+      placeholder: Windows 11 25H2, 150 %, two monitors
+    validations:
+      required: true
+  - type: input
+    id: player
+    attributes:
+      label: Player
+      placeholder: Spotify from the Microsoft Store
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: The end of `%APPDATA%\lonesome\app.log`, if there is one.
+      render: text
